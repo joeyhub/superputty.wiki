@@ -18,7 +18,11 @@ Moving or deleting a session should trigger an update in layouts.
 
 However this appears to be deeply embedded in a third party library. To open all layout files and update each time is excessive.
 
-Each session could use a globally unique id rather than an id space per node. This is easy to implement and falls in line with future changes. It is less flexible for highly dynamic trees with mixed origins.
+Each session could use a globally unique id rather than an id space per node. This is easy to implement and falls in line with future changes. It is less flexible for highly dynamic trees with mixed origins. It is also slower as it requires a full tree search to locate a node.
+
+It is possible to iterate all layouts, load into a scope instance, modify the persist string accordingly and to put the layout back.
+
+I think that this problem has always existed with remove and rename. If this is the case it should not be fixed this round.
 
 Recommendation:
 * Propose future plan for a 2.* or 3.* release which removes any legacy elements (backwards compatibility, etc) at best providing importers.
