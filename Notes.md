@@ -3,7 +3,7 @@ Potential issues:
 * Moving or deleting a session should trigger an update in layouts.
 
 Missing:
-* Configuration checkbox for prefix tabs.
+* ~~Configuration checkbox for prefix tabs.~~ Now a tab title behaviour.
 * Configuration GUI for open with.
 * C# doc for methods and classes.
 
