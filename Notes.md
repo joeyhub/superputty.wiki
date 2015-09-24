@@ -22,7 +22,9 @@ Each session could use a globally unique id rather than an id space per node. Th
 
 It is possible to iterate all layouts, load into a scope instance, modify the persist string accordingly and to put the layout back.
 
-I think that this problem has always existed with remove and rename. If this is the case it should not be fixed this round.
+I think that this problem has always existed with remove and rename. I can't see any provisions for this in the original version so I do not think it should be fixed now.
+
+There is a slight behaviour change. A rename should not invalidate and item in layouts. On the other hand restoring an item by name will cause it to reactivate in the original but not in the new.
 
 Recommendation:
 * Propose future plan for a 2.* or 3.* release which removes any legacy elements (backwards compatibility, etc) at best providing importers.
