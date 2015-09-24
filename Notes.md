@@ -4,7 +4,7 @@ Potential issues:
 
 Missing:
 * ~~Configuration checkbox for prefix tabs.~~ Now a tab title behaviour.
-* Configuration GUI for open with.
+* ~~Configuration GUI for open with.~~ It is simple but works.
 * C# doc for methods and classes.
 
 Even more feature ideas:
