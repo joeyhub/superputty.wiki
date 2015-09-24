@@ -1,10 +1,11 @@
 Potential issues:
-* Parsing OpenWith options might crash for an initial install for empty text. Needs to be tested.
+* ~~Parsing OpenWith options might crash for an initial install for empty text. Needs to be tested.~~ Fixed X2.
 * Moving or deleting a session should trigger an update in layouts.
 
 Missing:
 * Configuration checkbox for prefix tabs.
 * Configuration GUI for open with.
+* C# doc for methods and classes.
 
 Even more feature ideas:
 * Multi select in treesession. - Feature creep at this stage.
