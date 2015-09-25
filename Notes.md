@@ -24,13 +24,6 @@ The next step is to implement GUI support for the XMLFile source. I don't think 
 
 Upstream master is continually integrated into this branch.
 
-More feature ideas:
-* Multi select in treesession. - Feature creep at this stage.
-* Ability to dock preferences window. ~ Depends if it is easy.
-* Openwith to be able to dock. + If time permits.
-* Option to create dock grids. ~ If time is available. How to implement can vary. Might be a layouts related issue.
-* Evil: Allow any window/application to be dragged into a dock. - Changes the scope of the application into a window manager.
-
 Problematic issues:
 Moving or deleting a session should trigger an update in layouts.
 
@@ -75,4 +68,8 @@ Other possible future features that I am thinking about implementing much later 
 * Live sessions in tree, etc? - Same as tab groups (potential scope creep at this stage).
 * In built SSH capability. - A lot of work, small improvement, also replacing scripts.
 * Add copy host/port/both to keyboard. + Easy to do. Helps fill the gap.
-
+* Multi select in treesession. - Feature creep at this stage.
+* Ability to dock preferences window. ~ Depends if it is easy.
+* Openwith to be able to dock. + If time permits.
+* Option to create dock grids. ~ If time is available. How to implement can vary. Might be a layouts related issue.
+* Evil: Allow any window/application to be dragged into a dock. - Changes the scope of the application into a window manager.
