@@ -20,7 +20,7 @@ Status:
 
 This branch is buildable and relatively stable but should not be used other than for testing purposes. The file formats are subject to change without warning and without backwards compatibility.
 
-The next step is to implement GUI support for the XMLFile source. I don't think this is a good idea as a feature in practice as import is sufficient. There might be a small case for using it with possible features such as auto reload on changes (file on a share or automatically updated by an external process). The purpose of this however is to give a better idea of what is required to support source folders in general.
+The next step is to implement GUI support for the XMLFile source. I don't think this is a good idea as a feature in practice as import is sufficient. There might be a small case for using it with possible features such as auto reload on changes (file on a share or automatically updated by an external process). The purpose of this however is to give a better idea of what is required to support source folders and will lead to a better class design.
 
 Upstream master is continually integrated into this branch.
 
