@@ -7,6 +7,7 @@ Missing:
 * C# doc for methods and classes. Last step.
 
 Objective:
+
 To improve performance or to make it easier to improve performance.
 
 To modify the core data model for sessions to allow multiple inline sources that can be updated in real time or manually by right clicking and reloading.
@@ -16,6 +17,7 @@ These changes will allow an extensible tree structure. A user will be able to ri
 I have taken a more fundamental and integrated approach to this rather than relying on importers that overlay the existing system.
 
 Status:
+
 This branch is buildable and relatively stable but should not be used other than for testing purposes. The file formats are subject to change without warning and without backwards compatibility.
 
 The next step is to implement GUI support for the XMLFile source. I don't think this is a good idea as a feature in practice as import is sufficient. There might be a small case for using it with possible features such as auto reload on changes (file on a share or automatically updated by an external process). The purpose of this however is to give a better idea of what is required to support source folders in general.
