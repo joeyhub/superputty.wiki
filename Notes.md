@@ -45,7 +45,32 @@ There is a slight behaviour change. A rename should not invalidate and item in l
 Recommendation:
 * Propose future plan for a 2.* or 3.* release which removes any legacy elements (backwards compatibility, etc) at best providing importers.
 
-Other items:
+Features I will add once stable:
+* A network folder that is has a read only property for the treeview and a remote unique id property. This takes data from a streaming TCP service. This will be my own personal thing but will also to test the feasibility and help provide an initial pattern.
 
-https://github.com/jimradford/superputty/issues/543
+Other bugs/issues that I know of and may or may not fix:
+* Hotkeys not registering when the putty window is focused. This is problematic for quick switching.
+* In some situations the putty window steals focus when it shouldn't.
+* The full path text doesn't fit into the open sessions dialog and it is not resizable.
+* DataView for open session crashes with a large number of sessions due to stack overflow. To reproduce you have to go to the bottom of the list and choose an item.
+* Sometimes the puttypanel still have the border. This suddenly started happening a lot so I might have damaged it.
+
+Other bugs I will likely leave for others to fix/investigate (can be registered as issues):
+* Drop down menu for open tabs gets too big.
+* Putty can be expensive for the CPU/GUI when it has a lot of activity (could test with playing a libcaca movie). It should be confirmed whether or not putty can reduce load when out of view (open separately, play libcaca until slow then minimise and see if there is a difference) and if so if it does this with superputty with tests (same but instead of minimise make not shown in tab). However I think the GUI performance problems are largely solved now.
+
+Other possible future features that I am thinking about implementing much later along with my thoughts (+ means I think it should be done, - means I think it should not be done or not done until later, ~ means its 50/50):
+* Connect N times. + Should be easy.
+* Ability to export config files for other apps, perhaps on a per folder basis. ~ Might be better as a personal plugin.
+* Encrypted config with single password. + Should be easy and other users want it.
+* Manage pageant/etc. - A bat script can manage.
+* Replace pageant with single password solution. ~ Depends how easy the pageant protocol is to copy.
+* Allow the sessions list to be shown (cloned) as many times as the user likes so that different filters can be used. ~ It is not essential but could be easy.
+* More advanced send commands filters using switch session like filter. ~ Also not essential. This kind of thing should be scripted.
+* WPF? - Wont improve much.
+* Tab groups? - A lot of work, small improvement. Would be better to think about when the software is more stable.
+* Application panel groups? - Same as tab groups.
+* Live sessions in tree, etc? - Same as tab groups (potential scope creep at this stage).
+* In built SSH capability. - A lot of work, small improvement, also replacing scripts.
+* Add copy host/port/both to keyboard. + Easy to do. Helps fill the gap.
 
