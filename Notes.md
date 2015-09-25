@@ -27,7 +27,7 @@ More feature ideas:
 * Ability to dock preferences window. ~ Depends if it is easy.
 * Openwith to be able to dock. + If time permits.
 * Option to create dock grids. ~ If time is available. How to implement can vary. Might be a layouts related issue.
-* Evil: Allow any window/application to be dragged into a dock. - Changes the scope of the application into a windows manager.
+* Evil: Allow any window/application to be dragged into a dock. - Changes the scope of the application into a window manager.
 
 Problematic issues:
 Moving or deleting a session should trigger an update in layouts.
