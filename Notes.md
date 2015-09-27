@@ -26,9 +26,11 @@ This branch is buildable and relatively stable but should not be used other than
 
 An XML File source has been implemented experimentally as a prototype to help determine requirements for class structure, GUI and user interaction.
 
-There is a potential issue around circular references and autoloading.
+The next step is to implement a read only file source from a network that can be live updated. Although it will be possible to reload the root each time I specifically will make it live update compatible because more complex live sources might need this. The whole root reloading for small changes is not going to be very user friendly.
 
-The next step is to implement a read only file source from a network that can be live updated (http for simplicity). Although it will be possible to reload the root each time I specifically will make it live update compatible because more complex live sources might need this. The whole root reloading for small changes is not going to be very user friendly.
+http://www.codeproject.com/Articles/16113/Retreiving-a-list-of-network-computer-names-using
+
+I will use this.
 
 Upstream master is continually integrated into this branch.
 
@@ -37,7 +39,7 @@ Moving or deleting a session should trigger an update in layouts.
 
 However this appears to be deeply embedded in a third party library. To open all layout files and update each time is excessive.
 
-Each session could use a globally unique id rather than an id space per node. This is easy to implement and falls in line with future changes. It is less flexible for highly dynamic trees with mixed origins. It is also slower as it requires a full tree search to locate a node.
+Each session could use a globally unique id rather than an id space per node. This is easy to implement and falls in line with future changes. It is less flexible for highly dynamic trees with mixed origins. It is also slower as it requires a full tree search to locate a node. Right now it works similarly to MIB and SNMP.
 
 It is possible to iterate all layouts, load into a scope instance, modify the persist string accordingly and to put the layout back.
 
