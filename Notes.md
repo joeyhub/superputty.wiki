@@ -54,6 +54,8 @@ Sources and circular references needs some decisions to be made.
 * Circular references are less problematic without automatic loading or with control over automatic loading but this can get fairly complex. If everything except the root is manually loaded the user can load sources in a circular fashion until their hearts content. This makes some weird problems though with modifying one loaded instance with the others representing the old state.
 * Have various rules about what sources can be loaded within other sources. This can also be tricky.
 
+I went for the nested approach because it allows organisation within folders. Something like this could be overlayed (given a path to appear in that must be in the standard root tree) but it isn't pretty. Perhaps given the pains of implementation and weird possibilities it brings about keeping other sources in the top level would not be such a deficit to the user. I can't see it being problematic unless the user has an awful lot of remote sources they might want to sort/categorise somehow.
+
 #Recommendation
 * Propose future plan for a 2.* or 3.* release which removes any legacy elements (backwards compatibility, etc) at best providing importers.
 
