@@ -56,7 +56,7 @@ Sources and circular references needs some decisions to be made.
 
 I went for the nested approach because it allows organisation within folders. Something like this could be overlayed (given a path to appear in that must be in the standard root tree) but it isn't pretty. Perhaps given the pains of implementation and weird possibilities it brings about keeping other sources in the top level would not be such a deficit to the user. I can't see it being problematic unless the user has an awful lot of remote sources they might want to sort/categorise somehow.
 
-On the other hand, if the quest for perfection is dropped we could leave it in the hand of users/developers of plugins to be responsible for those strange cases where circular references might happen.
+On the other hand, if the quest for perfection is dropped we could leave it in the hand of users/developers of plugins to be responsible for those strange cases where circular references might happen. Enhancing the Guid system by using a string/source on top to try to predetect issues then where possible using a guid, etc could be enough.
 
 #Recommendation
 * Propose future plan for a 2.* or 3.* release which removes any legacy elements (backwards compatibility, etc) at best providing importers.
