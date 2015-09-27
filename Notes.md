@@ -6,11 +6,11 @@
 * ~~Configuration GUI for open with.~~ It is simple but works.
 * C# doc for methods and classes. Last step.
 
-Ideal:
+#Ideal:
 * Some despaghettification of the class structure.
 * Comments for private items.
 
-Objective:
+#Objective:
 
 To improve performance or to make it easier to improve performance.
 
@@ -20,7 +20,7 @@ These changes will allow an extensible tree structure. A user will be able to ri
 
 I have taken a more fundamental and integrated approach to this rather than relying on importers that overlay the existing system. This approach does not prohibit the simpler approach and allows more flexibility.
 
-Status:
+#Status:
 
 This branch is buildable and relatively stable but should not be used other than for testing purposes. The file formats are subject to change without warning and without backwards compatibility.
 
@@ -34,7 +34,7 @@ I will use this.
 
 Upstream master is continually integrated into this branch.
 
-Problematic issues:
+#Problematic issues:
 Moving or deleting a session should trigger an update in layouts.
 
 However this appears to be deeply embedded in a third party library. To open all layout files and update each time is excessive.
@@ -47,13 +47,13 @@ I think that this problem has always existed with remove and rename. I can't see
 
 There is a slight behaviour change. A rename should not invalidate and item in layouts. On the other hand restoring an item by name will cause it to reactivate in the original but not in the new.
 
-Recommendation:
+#Recommendation:
 * Propose future plan for a 2.* or 3.* release which removes any legacy elements (backwards compatibility, etc) at best providing importers.
 
-Features I will add once stable:
+#Features I will add once stable:
 * A network folder that is has a read only property for the treeview and a remote unique id property. This takes data from a streaming TCP service. This will be my own personal thing but will also to test the feasibility and help provide an initial pattern.
 
-Other bugs/issues that I know of and may or may not fix:
+#Other bugs/issues that I know of and may or may not fix:
 * Hotkeys not registering when the putty window is focused. This is problematic for quick switching.
 * In some situations the putty window steals focus when it shouldn't.
 * The full path text doesn't fit into the open sessions dialog and it is not resizable.
@@ -64,7 +64,7 @@ Other bugs I will likely leave for others to fix/investigate (can be registered 
 * Drop down menu for open tabs gets too big.
 * Putty can be expensive for the CPU/GUI when it has a lot of activity (could test with playing a libcaca movie). It should be confirmed whether or not putty can reduce load when out of view (open separately, play libcaca until slow then minimise and see if there is a difference) and if so if it does this with superputty with tests (same but instead of minimise make not shown in tab). However I think the GUI performance problems are largely solved now.
 
-Other possible future features that I am thinking about implementing much later along with my thoughts (+ means I think it should be done, - means I think it should not be done or not done until later, ~ means its 50/50):
+#Other possible future features that I am thinking about implementing much later along with my thoughts (+ means I think it should be done, - means I think it should not be done or not done until later, ~ means its 50/50):
 * Connect N times. + Should be easy.
 * Ability to export config files for other apps, perhaps on a per folder basis. ~ Might be better as a personal plugin.
 * Encrypted config with single password. + Should be easy and other users want it.
