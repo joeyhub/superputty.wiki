@@ -6,6 +6,10 @@ Missing:
 * ~~Configuration GUI for open with.~~ It is simple but works.
 * C# doc for methods and classes. Last step.
 
+Ideal:
+* Some despaghettification of the class structure.
+* Comments for private items.
+
 Objective:
 
 To improve performance or to make it easier to improve performance.
@@ -20,7 +24,11 @@ Status:
 
 This branch is buildable and relatively stable but should not be used other than for testing purposes. The file formats are subject to change without warning and without backwards compatibility.
 
-The next step is to implement GUI support for the XMLFile source. I don't think this is a good idea as a feature in practice as import is sufficient. There might be a small case for using it with possible features such as auto reload on changes (file on a share or automatically updated by an external process). The purpose of this however is to give a better idea of what is required to support source folders and will lead to a better class design.
+An XML File source has been implemented experimentally as a prototype to help determine requirements for class structure, GUI and user interaction.
+
+There is a potential issue around circular references and autoloading.
+
+The next step is to implement a read only file source from a network that can be live updated (http for simplicity). Although it will be possible to reload the root each time I specifically will make it live update compatible because more complex live sources might need this. The whole root reloading for small changes is not going to be very user friendly.
 
 Upstream master is continually integrated into this branch.
 
