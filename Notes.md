@@ -1,7 +1,7 @@
-Potential issues:
+#Potential issues:
 * ~~Parsing OpenWith options might crash for an initial install for empty text. Needs to be tested.~~ Fixed X2.
 
-Missing:
+#Missing:
 * ~~Configuration checkbox for prefix tabs.~~ Now a tab title behaviour.
 * ~~Configuration GUI for open with.~~ It is simple but works.
 * C# doc for methods and classes. Last step.
