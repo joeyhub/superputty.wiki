@@ -18,7 +18,7 @@ To modify the core data model for sessions to allow multiple inline sources that
 
 These changes will allow an extensible tree structure. A user will be able to right click and create a new source folder which will include sources from another
 
-I have taken a more fundamental and integrated approach to this rather than relying on importers that overlay the existing system. This approach do not prohibit the simpler approach and allows more flexibility.
+I have taken a more fundamental and integrated approach to this rather than relying on importers that overlay the existing system. This approach does not prohibit the simpler approach and allows more flexibility.
 
 Status:
 
