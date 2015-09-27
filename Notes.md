@@ -14,7 +14,7 @@
 
 To improve performance or to make it easier to improve performance.
 
-To modify the core data model for sessions to allow multiple inline sources that can be updated in real time or manually by right clicking and reloading.
+To modify the core data model for sessions to allow multiple sources in the tree that can be updated in real time or manually by right clicking and reloading.
 
 These changes will allow an extensible tree structure. A user will be able to right click and create a new source folder which will include sources from another
 
