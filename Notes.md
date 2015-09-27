@@ -47,6 +47,13 @@ I think that this problem has always existed with remove and rename. I can't see
 
 There is a slight behaviour change. A rename should not invalidate and item in layouts. On the other hand restoring an item by name will cause it to reactivate in the original but not in the new.
 
+Sources and circular references needs some decisions to be made.
+
+* Multiple session panels, for each source is a possible simplification or a root node for each. I like my one giant tree to rule them all though but this approach deserves strong consideration.
+* I've used a Guid in one case. A constraint on type and source string can also work for the most part. There is no guaranteed way to always eliminate circular references.
+* Circular references are less problematic without automatic loading or with control over automatic loading but this can get fairly complex. If everything except the root is manually loaded the user can load sources in a circular fashion until their hearts content. This makes some weird problems though with modifying one loaded instance with the others representing the old state.
+* Have various rules about what sources can be loaded within other sources. This can also be tricky.
+
 #Recommendation
 * Propose future plan for a 2.* or 3.* release which removes any legacy elements (backwards compatibility, etc) at best providing importers.
 
