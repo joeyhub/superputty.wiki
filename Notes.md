@@ -79,7 +79,7 @@ On the other hand, if the quest for perfection is dropped we could leave it in t
 * Sometimes the puttypanel still have the border. This suddenly started happening a lot so I might have damaged it.
 * In at least one instance panels started opening outside of the dock pane. Seemed to fix its self after I closed some and changed tab a few times.
 
-Other bugs I will likely leave for others to fix/investigate (can be registered as issues):
+#Other bugs I will likely leave for others to fix/investigate (can be registered as issues):
 * Drop down menu for open tabs gets too big.
 * Putty can be expensive for the CPU/GUI when it has a lot of activity (could test with playing a libcaca movie). It should be confirmed whether or not putty can reduce load when out of view (open separately, play libcaca until slow then minimise and see if there is a difference) and if so if it does this with superputty with tests (same but instead of minimise make not shown in tab). However I think the GUI performance problems are largely solved now.
 
