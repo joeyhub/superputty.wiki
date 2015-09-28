@@ -71,7 +71,7 @@ On the other hand, if the quest for perfection is dropped we could leave it in t
 #Features I will add once stable
 * A network folder that is has a read only property for the treeview and a remote unique id property. This takes data from a streaming TCP service. This will be my own personal thing but will also to test the feasibility and help provide an initial pattern.
 
-#Other bugs/issues that I know of and may or may not fix
+#Other bugs that I know about and may or may not fix
 * Hotkeys not registering when the putty window is focused. This is problematic for quick switching.
 * In some situations the putty window steals focus when it shouldn't.
 * The full path text doesn't fit into the open sessions dialog and it is not resizable.
