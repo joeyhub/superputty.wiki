@@ -47,7 +47,16 @@ I think that this problem has always existed with remove and rename. I can't see
 
 There is a slight behaviour change. A rename should not invalidate and item in layouts. On the other hand restoring an item by name will cause it to reactivate in the original but not in the new.
 
-I implemented an id system that avoids problems with duplicate names which were harder to manage with the original system. However I think that I should go back to a system of unique names now that it might be easier to handle. The only major drawback of this is that some instances would need a delimiter and I don't want this because from multiple sources it is not clear what the delimiter will be. This would need something special for paths or a lot of thinking about the best delimiter with the lowest chance of colliding with something else. It could be possible to encode or escape identifiers but I need to choose an encoding that humans can deal with. It might be enough to have the delimited escaped with backslash. The idea of varying delimiters is also worth some consideration which would mean that the head of the string would have to be taken by each node processing it (this is still an imperfect approach however in some edge cases). This is something I must strongly consider before submitting the data format as a final one.
+I implemented an id system that avoids problems with duplicate names which were harder to manage with the original system. However I think that I should go back to a system of unique names now that it might be easier to handle. The only major drawback of this is that some instances would need a delimiter and I don't want this because from multiple sources it is not clear what the delimiter will be. This would need something special for paths or a lot of thinking about the best delimiter with the lowest chance of colliding with something else. It could be possible to encode or escape identifiers but I need to choose an encoding that humans can deal with. It might be enough to have the delimited escaped with backslash. The idea of varying delimiters is also worth some consideration which would mean that the head of the string would have to be taken by each node processing it (this is still an imperfect approach however in some edge cases). This is something I must strongly consider before submitting the data format as a final one. Id strings could also use JSON although it is a bit verbose and doesn't port to command line well. CSV style parsing is more minimal. That is useful because it allows reusing a serializer with common library support.
+
+CSV means a path will appear as:
+folderA,folderB,folderC,SessionA
+
+In some cases a user might need to put something like:
+folderA,folderB,folderC,"SessionA, Something else"
+folderA,folderB,folderC,"SessionA, ""Something else"""
+
+Users of superputty should be at least somewhat technical so should be able to manage this if it is documented. Currently use cases for user handling of id strings appear to be very low.
 
 By name effects:
 Move folder. Create folder. Copy Folder. Move Session. Create Session. Edit Session. Copy Session.
