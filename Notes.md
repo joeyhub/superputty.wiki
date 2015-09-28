@@ -66,8 +66,11 @@ CSV libraries often support a choice of delimiter so it might be possible to ret
 Users of superputty should be at least somewhat technical so should be able to manage this if it is documented. Currently use cases for user handling of id strings appear to be very low.
 
 By name effects:
+
 Move folder. Create folder. Copy Folder. Move Session. Create Session. Edit Session. Copy Session.
+
 Many of those can use a check and in some cases auto rename.
+
 Import - this can create a new folder that can be auto renamed. It introduces a question of merging. If it overlays the base tree it will need to merge with existing sessions in some places. This will need an underwrite, overwrite or skip consideration. Multiselect and bulk move down the line could accomplish the same. I think it might be best to stick to importing into a unique folder and for improved UI features in the session tree to manage merging later.
 
 ###Nesting and Circular references
