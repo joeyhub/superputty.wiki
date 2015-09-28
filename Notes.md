@@ -38,6 +38,10 @@ The following step is to convert the system back to name based with CSV set to u
 
 #Problematic issues
 
+### Confirming .NET compatibility/version.
+
+Need to double check that all the new libraries used are within a certain .NET version.
+
 ### Applying updates to sessions to linked resources (layouts, etc).
 
 Moving or deleting a session should trigger an update in layouts.
