@@ -72,6 +72,7 @@ On the other hand, if the quest for perfection is dropped we could leave it in t
 * The full path text doesn't fit into the open sessions dialog and it is not resizable.
 * DataView for open session crashes with a large number of sessions due to stack overflow. To reproduce you have to go to the bottom of the list and choose an item.
 * Sometimes the puttypanel still have the border. This suddenly started happening a lot so I might have damaged it.
+* In at least one instance panels started opening outside of the dock pane. Seemed to fix its self after I closed some and changed tab a few times.
 
 Other bugs I will likely leave for others to fix/investigate (can be registered as issues):
 * Drop down menu for open tabs gets too big.
