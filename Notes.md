@@ -53,8 +53,8 @@ CSV means a path will appear as:
 folderA,folderB,folderC,SessionA
 
 In some cases a user might need to put something like:
-folderA,folderB,folderC,"SessionA, Something else"
-folderA,folderB,folderC,"SessionA, ""Something else"""
+* folderA,folderB,folderC,"SessionA, Something else"
+* folderA,folderB,folderC,"SessionA, ""Something else"""
 
 Users of superputty should be at least somewhat technical so should be able to manage this if it is documented. Currently use cases for user handling of id strings appear to be very low.
 
