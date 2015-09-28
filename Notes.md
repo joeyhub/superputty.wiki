@@ -36,6 +36,8 @@ Upstream master is continually integrated into this branch.
 
 The following step is to convert the system back to name based with CSV set to use / as a delimiter.
 
+Shockingly C# .NET does not appear to include a true CSV serializer until recently.
+
 #Problematic issues
 
 ### Confirming .NET compatibility/version.
