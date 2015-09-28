@@ -49,6 +49,11 @@ There is a slight behaviour change. A rename should not invalidate and item in l
 
 I implemented an id system that avoids problems with duplicate names which were harder to manage with the original system. However I think that I should go back to a system of unique names now that it might be easier to handle. The only major drawback of this is that some instances would need a delimiter and I don't want this because from multiple sources it is not clear what the delimiter will be. This would need something special for paths or a lot of thinking about the best delimiter with the lowest chance of colliding with something else. It could be possible to encode or escape identifiers but I need to choose an encoding that humans can deal with. It might be enough to have the delimited escaped with backslash. The idea of varying delimiters is also worth some consideration which would mean that the head of the string would have to be taken by each node processing it (this is still an imperfect approach however in some edge cases). This is something I must strongly consider before submitting the data format as a final one.
 
+By name effects:
+Move folder. Create folder. Copy Folder. Move Session. Create Session. Edit Session. Copy Session.
+Many of those can use a check and in some cases auto rename.
+Import - this can create a new folder that can be auto renamed. It introduces a question of merging. If it overlays the base tree it will need to merge with existing sessions in some places. This will need an underwrite, overwrite or skip consideration. Multiselect and bulk move down the line could accomplish the same. I think it might be best to stick to importing into a unique folder and for improved UI features in the session tree to manage merging later.
+
 Sources and circular references needs some decisions to be made.
 
 * Multiple session panels, for each source is a possible simplification or a root node for each. I like my one giant outrageously flexible tree to rule them all though but this approach deserves strong consideration. A root node per source is the easiest to implement at this stage.
