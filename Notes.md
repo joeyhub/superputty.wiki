@@ -35,6 +35,9 @@ I will use this.
 Upstream master is continually integrated into this branch.
 
 #Problematic issues
+
+### Applying updates to sessions to linked resources (layouts, etc).
+
 Moving or deleting a session should trigger an update in layouts.
 
 However this appears to be deeply embedded in a third party library. To open all layout files and update each time is excessive.
@@ -47,6 +50,8 @@ I think that this problem has always existed with remove and rename. I can't see
 
 There is a slight behaviour change. A rename should not invalidate and item in layouts. On the other hand restoring an item by name will cause it to reactivate in the original but not in the new.
 
+### Paths, unique identities and names
+
 I implemented an id system that avoids problems with duplicate names which were harder to manage with the original system. However I think that I should go back to a system of unique names now that it might be easier to handle. The only major drawback of this is that some instances would need a delimiter and I don't want this because from multiple sources it is not clear what the delimiter will be. This would need something special for paths or a lot of thinking about the best delimiter with the lowest chance of colliding with something else. It could be possible to encode or escape identifiers but I need to choose an encoding that humans can deal with. It might be enough to have the delimited escaped with backslash. The idea of varying delimiters is also worth some consideration which would mean that the head of the string would have to be taken by each node processing it (this is still an imperfect approach however in some edge cases). This is something I must strongly consider before submitting the data format as a final one. Id strings could also use JSON although it is a bit verbose and doesn't port to command line well. CSV style parsing is more minimal. That is useful because it allows reusing a serializer with common library support.
 
 CSV means a path will appear as:
@@ -56,12 +61,16 @@ In some cases a user might need to put something like:
 * folderA,folderB,folderC,"SessionA, Something else"
 * folderA,folderB,folderC,"SessionA, ""Something else"""
 
+CSV libraries often support a choice of delimiter so it might be possible to return to / as a delimiter and use CSV just to add new escaping when needed which is minimal and compatible. Using , as a delimiter might mean slightly less programming for anyone that wants to send a path as well as more likely library compatibility but my gut feeling is that the number of relevant libraries that don't allow a choice of delimiter might be too small to be a concern.
+
 Users of superputty should be at least somewhat technical so should be able to manage this if it is documented. Currently use cases for user handling of id strings appear to be very low.
 
 By name effects:
 Move folder. Create folder. Copy Folder. Move Session. Create Session. Edit Session. Copy Session.
 Many of those can use a check and in some cases auto rename.
 Import - this can create a new folder that can be auto renamed. It introduces a question of merging. If it overlays the base tree it will need to merge with existing sessions in some places. This will need an underwrite, overwrite or skip consideration. Multiselect and bulk move down the line could accomplish the same. I think it might be best to stick to importing into a unique folder and for improved UI features in the session tree to manage merging later.
+
+###Nesting and Circular references
 
 Sources and circular references needs some decisions to be made.
 
