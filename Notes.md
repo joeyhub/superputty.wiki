@@ -34,6 +34,8 @@ I will use this.
 
 Upstream master is continually integrated into this branch.
 
+The following step is to convert the system back to name based with CSV set to use / as a delimiter.
+
 #Problematic issues
 
 ### Applying updates to sessions to linked resources (layouts, etc).
