@@ -14,11 +14,13 @@
 
 To improve performance or to make it easier to improve performance.
 
-To modify the core data model for sessions to allow multiple sources in the tree that can be updated in real time or manually by right clicking and reloading.
+To modify the core data model for sessions to allow multiple sources in the tree that can be updated in real time or manually by right clicking and reloading. Specifically, a network service which sends updates in real time and that is built specifically to match the requirements of the new internal data format that will be implemented.
 
 These changes will allow an extensible tree structure. A user will be able to right click and create a new source folder which will include sources from another
 
 I have taken a more fundamental and integrated approach to this rather than relying on importers that overlay the existing system. This approach does not prohibit the simpler approach and allows more flexibility.
+
+To have a sufficiently flexible system that other features can be added so that it will be possible to merge into upstream master to receive continued updates and avoid a fork.
 
 #Status
 
@@ -34,9 +36,14 @@ I will use this.
 
 Upstream master is continually integrated into this branch.
 
-The following step is to convert the system back to name based with CSV set to use / as a delimiter.
-
-Shockingly C# .NET does not appear to include a true CSV serializer until recently.
+Next:
+* Switching back to unique names.
+* Using very simple backwards compatible schema for full ids.
+* Removing prototype sources.
+* Session folders and connections will have properties defining certain UI options.
+* Sources to be singleton by various parameters (type, source, guid).
+* The root folder fill be the only folder to load sources.
+* Experiment with simple automatic type converters on drop/drag.
 
 #Problematic issues
 
