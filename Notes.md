@@ -102,7 +102,7 @@ On the other hand, if the quest for perfection is dropped we could leave it in t
 
 #Other bugs that I know about and may or may not fix
 * Hotkeys not registering when the putty window is focused. This is problematic for quick switching.
-* In some situations the putty window steals focus when it shouldn't.
+* ~~In some situations the putty window steals focus when it shouldn't.~~ Quick fix. Several issues with focusing remain.
 * The full path text doesn't fit into the open sessions dialog and it is not resizable.
 * DataView for open session crashes with a large number of sessions due to stack overflow. To reproduce you have to go to the bottom of the list and choose an item.
 * Sometimes the puttypanel still have the border. This suddenly started happening a lot so I might have damaged it.
