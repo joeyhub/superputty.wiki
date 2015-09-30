@@ -28,18 +28,13 @@ This branch is buildable and relatively stable but should not be used other than
 
 An XML File source has been implemented experimentally as a prototype to help determine requirements for class structure, GUI and user interaction.
 
-The next step is to implement a read only file source from a network that can be live updated. Although it will be possible to reload the root each time I specifically will make it live update compatible because more complex live sources might need this. The whole root reloading for small changes is not going to be very user friendly.
-
-http://www.codeproject.com/Articles/16113/Retreiving-a-list-of-network-computer-names-using
-
-I will use this.
+I have experimented with integrating network sources to give a picture of future requirements and have subsequently removed those prototypes.
 
 Upstream master is continually integrated into this branch.
 
 Next:
 * Switching back to unique names.
 * Using very simple backwards compatible schema for full ids.
-* Removing prototype sources.
 * Session folders and connections will have properties defining certain UI options.
 * Sources to be singleton by various parameters (type, source, guid).
 * The root folder fill be the only folder to load sources.
